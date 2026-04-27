@@ -5,4 +5,4 @@ _*Hola, soy Sebastian Macrino. Alias:alias.necesito.El rey de Quilmes*
 - tengo wacha y tdah.
 - 
   > Mejor q yo todavia no nacio wacho
-  >>felizmente gobernado por mi wacha 
+  >>felizmente enamorado del amor de mi vida
